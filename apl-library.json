@@ -1,0 +1,20 @@
+{
+  "name": "wren_core_py",
+  "package": "wren-core-py",
+  "version": "1.0.0",
+  "title": "مكتبة wren_core_py — مكتبة wren_core للغة APL للغة APL",
+  "description": "مكتبة wren_core للغة APL. كلمات عربية للغة APL تلف حزمة wren_core.",
+  "entry": "wren_core_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wren-core-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wren_core_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wren_core_py"
+}
